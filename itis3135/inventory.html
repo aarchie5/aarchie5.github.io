@@ -3,19 +3,83 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inventory || ITIS3135</title>
-    <link rel="stylesheet" href="styles/default.css">
+<title>Adaija Archie's Abysmal Anteater || ITIS3135 || Inventory Table</title>    <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/spikey2.png">
     <script src="scripts/include.min.js" defer></script>
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
+    <!-- header component -->
     <div data-include="components/header.html"></div>
 
     <main>
-        <h2>Inventory Table</h2>
-    </main>
+    <h2>Inventory Table</h2>
+
+    <p class="explain">
+        Explore our current auction inventory featuring vintage treasures
+        and nostalgic collectibles. Browse each item's category, era,
+        starting bid, and auction availability.
+    </p>
+
+    <!-- The auction-inventory class provides consistent table styling. -->
+    <table class="auction-inventory">
+        <caption>Current Auction Inventory</caption>
+        <thead>
+            <tr>
+                <th scope="col">Item</th>
+                <th scope="col">Category</th>
+                <th scope="col">Era</th>
+                <th scope="col">Starting Bid</th>
+                <th scope="col">Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Mid-Century Lounge Chair</td>
+                <td>Furniture</td>
+                <td>1960s</td>
+                <td>$150</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Chucky Action Figure</td>
+                <td>Retro Toys</td>
+                <td>1990s</td>
+                <td>$45</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Vintage Lava Lamp</td>
+                <td>Lighting</td>
+                <td>1970s</td>
+                <td>$60</td>
+                <td>Pending</td>
+            </tr>
+            <tr>
+                <td>MAD Magazine Collection</td>
+                <td>Magazines &amp; Posters</td>
+                <td>1980s</td>
+                <td>$25</td>
+                <td>Sold</td>
+            </tr>
+            <tr>
+                <td>Coca-Cola Advertising Sign</td>
+                <td>Branded Memorabilia</td>
+                <td>1950s</td>
+                <td>$85</td>
+                <td>Available</td>
+            </tr>
+            <tr>
+                <td>Vintage Graphic T-Shirt</td>
+                <td>Clothing</td>
+                <td>1990s</td>
+                <td>$35</td>
+                <td>Available</td>
+            </tr>
+        </tbody>
+    </table>
+</main>
 
     <div data-include="components/footer.html"></div>
 </body>

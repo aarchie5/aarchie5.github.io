@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Survey || ITIS3135</title>
+    <title>Adaija Archie's Abysmal Anteater || ITIS3135 || Auction Collector Survey</title>
     <link rel="stylesheet" href="styles/default.css">
     <link rel="icon" type="image/png" href="images/spikey2.png">
     <script src="scripts/include.min.js" defer></script>
@@ -11,12 +11,114 @@
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
+    <!-- Divs are used to load the shared header and footer components. -->
     <div data-include="components/header.html"></div>
 
-    <main>
-        <h2>Survey Form</h2>
-        <p>This page will contain my freeCodeCamp survey form project.</p>
-    </main>
+    
+<main>
+    <!-- IDs are required for freeCodeCamp survey form tests -->
+    <h2 id="title">Auction Collector Survey</h2>
+
+    <p id="description">
+        Welcome to Abysmal Anteater's Alluring Auction! Help us discover
+        which nostalgic treasures you would like to see in our upcoming
+        retro toy auctions.
+    </p>
+
+    <form id="survey-form">
+
+        <label id="name-label" for="name">Full Name:</label>
+        <input id="name" name="name" type="text"
+            placeholder="Enter your name" required>
+
+        <label id="email-label" for="email">Email Address:</label>
+        <input id="email" name="email" type="email"
+            placeholder="Enter your email" required>
+
+        <label id="number-label" for="number">Years of Collecting:</label>
+        <input id="number" name="experience" type="number"
+            min="0" max="100" placeholder="Enter years">
+
+        <label for="dropdown">Favorite Era of Toys:</label>
+        <select id="dropdown" name="era" required>
+            <option value="">Select an era</option>
+            <option value="1970s">1970s</option>
+            <option value="1980s">1980s</option>
+            <option value="1990s">1990s</option>
+            <option value="2000s">2000s</option>
+            <option value="2010s">2010s</option>
+        </select>
+
+        <fieldset>
+            <legend>What is your typical bidding budget?</legend>
+
+            <label>
+                <input type="radio" name="budget" value="under-25" required>
+                Under $25
+            </label>
+
+            <label>
+                <input type="radio" name="budget" value="25-50">
+                $25 – $50
+            </label>
+
+            <label>
+                <input type="radio" name="budget" value="51-100">
+                $51 – $100
+            </label>
+
+            <label>
+                <input type="radio" name="budget" value="over-100">
+                Over $100
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>What collectibles interest you?</legend>
+
+            <label>
+                <input type="checkbox" name="interests" value="action-figures">
+                Action Figures
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests" value="electronic-toys">
+                Electronic Toys
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests" value="dolls">
+                Vintage Dolls
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests" value="trading-cards">
+                Trading Cards
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests" value="video-games">
+                Retro Video Games
+            </label>
+
+            <label>
+                <input type="checkbox" name="interests" value="novelty">
+                Novelty Collectibles
+            </label>
+        </fieldset>
+
+        <label for="comments">
+            What nostalgic treasures would you like to see at our next auction?
+        </label>
+
+        <textarea id="comments" name="comments" rows="5"
+            placeholder="Tell us what you are looking for..."></textarea>
+
+        <button id="submit" type="submit">Submit Survey</button>
+
+    </form>
+</main>
+
 
     <div data-include="components/footer.html"></div>
 

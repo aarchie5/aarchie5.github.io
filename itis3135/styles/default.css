@@ -6,6 +6,7 @@ body {
     max-width: 1200px;
     width: 90%;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 h1,
@@ -84,5 +85,353 @@ blockquote {
 h6.display-name {
     font-size: 2rem;
     text-align: center;
-    white-space: nowrap;
+}
+
+
+/* auction survey */
+
+#description {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+#survey-form {
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #e6e6e6;
+    border: 3px solid darkgreen;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#survey-form label {
+    display: block;
+    margin: 10px 0;
+}
+
+#survey-form > label {
+    font-weight: bold;
+}
+
+#survey-form input[type="text"],
+#survey-form input[type="email"],
+#survey-form input[type="number"],
+#survey-form select,
+#survey-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #666;
+    border-radius: 5px;
+    box-sizing: border-box;
+    /* white contrast to the grey */
+    background-color: #fff;
+    color: #303633;
+    font: inherit;
+}
+
+#survey-form fieldset {
+    border: 1px solid #6f541f;
+    border-radius: 5px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+#survey-form legend {
+    font-weight: bold;
+    color: #6f541f;
+}
+
+#survey-form input[type="radio"],
+#survey-form input[type="checkbox"] {
+    accent-color: darkgreen;
+    margin-right: 8px;
+}
+
+#survey-form textarea {
+    resize: vertical;
+}
+
+#survey-form button {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    background-color: darkgreen;
+    /* white contrast to the grey */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#survey-form button:hover {
+    background-color: #303633;
+}
+
+#survey-form :focus-visible {
+    outline: 3px solid #6f541f;
+    outline-offset: 3px;
+}
+
+/* auction cards */
+
+#playing-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.cards-heading {
+    width: 100%;
+    text-align: center;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    width: 280px;
+    height: 340px;
+    box-sizing: border-box;
+}
+
+.left {
+    align-self: flex-start;
+    color: #6f541f;
+}
+
+.middle {
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.right {
+    align-self: flex-end;
+    color: #6f541f;
+}
+
+.middle img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+}
+.auction-intro {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 0 auto 20px;
+}
+/* Auction Inventory Table */
+
+.auction-inventory {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 25px auto;
+    background-color: #e6e6e6;
+    border: 3px solid darkgreen;
+    box-sizing: border-box;
+}
+
+.auction-inventory caption {
+    font-family: Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #6f541f;
+    padding: 15px;
+}
+
+.auction-inventory th {
+    background-color: #234b35;
+    color: #f5f0df;
+    padding: 15px;
+    border: 1px solid #6f541f;
+}
+
+.auction-inventory td {
+    padding: 15px;
+    border: 1px solid #6f541f;
+    text-align: center;
+}
+
+.auction-inventory tbody tr:nth-child(even) {
+    background-color: #d5d9c4;
+}
+
+.auction-inventory tbody tr:hover {
+    background-color: #c4cba9;
+}
+/* Auction Documentation Page */
+
+.documentation-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    margin: 25px auto;
+}
+
+/* Auction guide navigation */
+
+#navbar {
+    width: 250px;
+    flex-shrink: 0;
+    background: #e6e6e6;
+    border: 3px solid darkgreen;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.nav-link {
+    display: block;
+    padding: 12px;
+    border-bottom: 1px solid #6f541f;
+    text-align: center;
+}
+
+.nav-link:hover {
+    background-color: #d5d9c4;
+}
+
+/* Auction instruction content */
+
+#main-doc {
+    flex: 1;
+    min-width: 0;
+}
+
+.main-section {
+    background-color: #e6e6e6;
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* Responsive documentation layout */
+
+@media screen and (max-width: 800px) {
+    .documentation-layout {
+        flex-direction: column;
+    }
+
+    #navbar {
+        width: 100%;
+    }
+
+    #main-doc {
+        width: 100%;
+    }
+}
+/* Auction Product Landing Page */
+
+.auction-banner {
+    background-color: #234b35;
+    color: #f5f0df;
+    text-align: center;
+    padding: 35px;
+    border-radius: 10px;
+    margin: 25px 0;
+    line-height: 1.6;
+}
+
+/* Featured auction item */
+
+.featured-product {
+    background-color: #e6e6e6;
+    border: 3px solid darkgreen;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px 0;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.featured-product img {
+    max-width: 280px;
+    width: 100%;
+    height: auto;
+}
+
+.featured-product figcaption {
+    font-family: Georgia, serif;
+    font-weight: bold;
+    color: #6f541f;
+    margin-top: 10px;
+}
+
+/* Promotional buttons */
+
+.auction-button,
+.auction-button:visited {
+    display: inline-block;
+    background-color: #234b35;
+    color: #f5f0df;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.auction-button:hover {
+    background-color: #303633;
+    text-decoration: underline;
+}
+
+.auction-button:focus-visible {
+    outline: 3px solid #6f541f;
+    outline-offset: 3px;
+}
+
+/* Auction benefits and categories */
+
+.auction-benefits,
+.auction-categories {
+    background-color: #e6e6e6;
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 25px 0;
+    line-height: 1.8;
+}
+
+.auction-categories ul {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+/* Closing call to action */
+
+.auction-cta {
+    background-color: #d5d9c4;
+    border: 2px solid darkgreen;
+    border-radius: 10px;
+    padding: 30px;
+    margin: 25px 0;
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Responsive product landing layout */
+
+@media screen and (max-width: 600px) {
+    .auction-categories ul {
+        grid-template-columns: 1fr;
+    }
+
+    .auction-banner,
+    .featured-product,
+    .auction-benefits,
+    .auction-categories,
+    .auction-cta {
+        padding: 15px;
+    }
 }
