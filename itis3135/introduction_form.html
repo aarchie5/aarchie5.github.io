@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaija Archie's Abysmal Anteater || ITIS3135 | Introduction Form</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/spikey2.png">
+    <script src="scripts/include.min.js" defer></script>
+    <script src="scripts/introduction.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- div loads the shared header -->
+    <div data-include="components/header.html"></div>
+    <main>
+        <h2>Introduction Form</h2>
+        <h3>Please Submit the Form Below</h3>
+        <!-- id form for collecting introduction information -->
+<form id="intro-form" class="intro-form">
+
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="first-name">First Name:</label>
+        <input type="text" id="first-name" name="firstName"
+            value="Adaija" placeholder="First Name" required>
+
+        <label for="middle-name">Middle Name or Initial (Optional):</label>
+        <input type="text" id="middle-name" name="middleName"
+            placeholder="Middle Name or Initial">
+
+        <label for="nickname">Nickname (Optional):</label>
+        <input type="text" id="nickname" name="nickname"
+            placeholder="Preferred Name">
+
+        <label for="last-name">Last Name:</label>
+        <input type="text" id="last-name" name="lastName"
+            value="Archie" placeholder="Last Name" required>
+
+        <label for="acknowledgment">Acknowledgment Statement:</label>
+        <textarea id="acknowledgment" name="acknowledgment"
+            placeholder="Enter your acknowledgment statement" required>I understand that what I put here is publicly available on the web and I won't put anything here that I don't want the public to see</textarea>
+
+        <label for="acknowledgment-date">Acknowledgment Date:</label>
+        <input type="text" id="acknowledgment-date" name="acknowledgmentDate"
+            value="9/6/26" placeholder="MM/DD/YY" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Mascot and Divider</legend>
+
+        <label for="mascot-adjective">Mascot Adjective:</label>
+        <input type="text" id="mascot-adjective" name="adjectives"
+            value="Abysmal" placeholder="Mascot Adjective" required>
+
+        <label for="mascot-animal">Mascot Animal:</label>
+        <input type="text" id="mascot-animal" name="animal"
+            value="Anteater" placeholder="Mascot Animal" required>
+
+        <label for="name-divider">Name Divider:</label>
+        <input type="text" id="name-divider" name="prettyNameDivider"
+            value="|" placeholder="~, |, ♥" required>
+    </fieldset>
+
+    <fieldset>
+    <legend>Picture</legend>
+
+    <figure>
+        <img src="images/profile.jpeg" id="picture-preview"
+            alt="Photo of myself ATV-ing in December for my birthday.">
+        <figcaption>Default Picture — Upload a New Picture to Replace It</figcaption>
+    </figure>
+
+    <label for="picture">Upload a Picture (Optional):</label>
+    <input type="file" id="picture" name="img" accept="image/*">
+
+    <label for="picture-alt">Picture Alternative Text:</label>
+    <input type="text" id="picture-alt" name="pictureAlt"
+        value="Photo of myself ATV-ing in December for my birthday."
+        placeholder="Describe the picture" required>
+
+    <label for="picture-caption">Picture Caption:</label>
+    <input type="text" id="picture-caption" name="caption"
+        value="Photo of myself ATV-ing in December for my birthday."
+        placeholder="Enter a picture caption" required>
+</fieldset>
+
+<fieldset>
+    <legend>Personal Statement</legend>
+
+    <label for="personal-statement">Personal Statement:</label>
+    <textarea id="personal-statement" name="statement"
+        placeholder="Introduce yourself" required>Hey there! My name is Adaija and this is my personal introductory page. I'm 25, Alabama born and Florida raised, and love computer science. I hope to use this page to improve my personal HTML skill and express myself in a new way!</textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Background Information</legend>
+
+    <label for="personal-background">Personal Background:</label>
+    <textarea id="personal-background" name="personalBackground"
+        placeholder="Describe your personal background" required>I am 25 and moved here right before COVID. I am originally from Florida and desperately miss the lifestyle out there; however, I don’t see myself going back anytime soon. Womp womp!</textarea>
+
+    <label for="professional-background">Professional Background:</label>
+    <textarea id="professional-background" name="professionalBackground"
+        placeholder="Describe your professional experience" required>I work as a hiring manager at a popular movie theatre chain here in Charlotte. I have been with them for about five years now, and if all goes well, I intend to use my time with the company to introduce myself to their technical roles once my degree is complete.</textarea>
+
+    <label for="academic-background">Academic Background:</label>
+    <textarea id="academic-background" name="academicBackground"
+        placeholder="Describe your academic background" required>I began my schooling at CPCC and quickly transferred to UNCC for Computer Science.</textarea>
+
+    <label for="subject-background">Background in This Subject:</label>
+    <textarea id="subject-background" name="subjectBackground"
+        placeholder="Describe your experience with web development" required>I have no experience when it comes to front end web design; however, the activity from day one was really engaging since I got a glimpse of what it looks like to make a webpage!</textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Work Environment</legend>
+
+    <label for="primary-computer">Primary Work Computer:</label>
+    <input type="text" id="primary-computer" name="primaryWorkComputer"
+        value="I typically use my macbook."
+        placeholder="Describe your primary computer" required>
+
+    <label for="primary-location">Primary Work Location:</label>
+    <input type="text" id="primary-location" name="primaryWorkLocation"
+        value="Home."
+        placeholder="Home, campus, library, etc." required>
+
+    <label for="alternate-computer">Alternate Computer &amp; Location:</label>
+    <input type="text" id="alternate-computer" name="alternateComputerLocation"
+        value="Campus computer at UNC Charlotte"
+        placeholder="Describe your alternate computer and location" required>
+</fieldset>
+
+<fieldset>
+    <legend>Courses I'm Taking and Why</legend>
+
+    <div id="courses">
+
+        <fieldset class="course">
+            <legend>Course 1</legend>
+
+            <label>Department:
+                <input type="text" name="department"
+                    value="ITIS" placeholder="ITIS" required>
+            </label>
+
+            <label>Course Number:
+                <input type="text" name="courseNumber"
+                    value="3200" placeholder="3200" required>
+            </label>
+
+            <label>Course Name:
+                <input type="text" name="courseTitle"
+                    value="Intro to Info Security &amp; Privacy"
+                    placeholder="Course Name" required>
+            </label>
+
+            <label>Reason for Taking:
+                <textarea name="reasonForTaking"
+                    placeholder="Why are you taking this course?" required>I've always wanted to learn more about ethical hacking.</textarea>
+            </label>
+
+            <button type="button" class="delete-course">Delete Course</button>
+        </fieldset>
+
+        <fieldset class="course">
+            <legend>Course 2</legend>
+
+            <label>Department:
+                <input type="text" name="department"
+                    value="ITIS" placeholder="ITIS" required>
+            </label>
+
+            <label>Course Number:
+                <input type="text" name="courseNumber"
+                    value="3135" placeholder="3135" required>
+            </label>
+
+            <label>Course Name:
+                <input type="text" name="courseTitle"
+                    value="Front-End App Development"
+                    placeholder="Course Name" required>
+            </label>
+
+            <label>Reason for Taking:
+                <textarea name="reasonForTaking"
+                    placeholder="Why are you taking this course?" required>Required for degree path.</textarea>
+            </label>
+
+            <button type="button" class="delete-course">Delete Course</button>
+        </fieldset>
+
+    </div>
+
+    <button type="button" id="add-course">Add Course</button>
+</fieldset>
+
+<fieldset>
+    <legend>Quote</legend>
+
+    <label for="quote">Favorite Quote:</label>
+    <textarea id="quote" name="quote"
+        placeholder="Enter your favorite quote" required>A diamond is just a lump of coal that did well under pressure.</textarea>
+
+    <label for="quote-author">Quote Author:</label>
+    <input type="text" id="quote-author" name="quoteAuthor"
+        value="Henry Kissinger"
+        placeholder="Name of the quote author" required>
+</fieldset>
+
+<fieldset>
+    <legend>Optional Information</legend>
+
+    <label for="funny-item">Funny or Interesting Item (Optional):</label>
+    <textarea id="funny-item" name="funnyItem"
+        placeholder="Share something funny or interesting">I have been to more countries than US states!</textarea>
+
+    <label for="something-to-share">Something I'd Like to Share (Optional):</label>
+    <textarea id="something-to-share" name="somethingToShare"
+        placeholder="Share anything else about yourself">I looooove my car and absolutely would love to talk car mods with anyone :D</textarea>
+</fieldset>
+
+<fieldset>
+    <legend>Personal and Professional Links</legend>
+
+    <label for="clt-web">CLT Web:</label>
+    <input type="url" id="clt-web" name="cltWeb"
+        value="https://webpages.charlotte.edu/aarchie5/"
+        placeholder="Enter your CLT Web URL" required>
+
+    <label for="github-io">GitHub.io:</label>
+    <input type="url" id="github-io" name="githubIo"
+        value="https://aarchie5.github.io/"
+        placeholder="Enter your GitHub Pages URL" required>
+
+    <label for="github">GitHub:</label>
+    <input type="url" id="github" name="github"
+        value="https://github.com/aarchie5"
+        placeholder="Enter your GitHub profile URL" required>
+
+    <label for="freecodecamp">freeCodeCamp:</label>
+    <input type="url" id="freecodecamp" name="freeCodeCamp"
+        value="https://www.freecodecamp.org/aacompsci"
+        placeholder="Enter your freeCodeCamp URL" required>
+
+    <label for="codecademy">Codecademy:</label>
+    <input type="url" id="codecademy" name="codecademy"
+        value="https://www.codecademy.com/profiles/aarchie00"
+        placeholder="Enter your Codecademy URL" required>
+
+    <label for="linkedin">LinkedIn:</label>
+    <input type="url" id="linkedin" name="linkedin"
+        value="https://www.linkedin.com/in/aarchie15"
+        placeholder="Enter your LinkedIn URL" required>
+</fieldset>
+
+<!-- Form control buttons -->
+<div class="form-buttons">
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="button" id="clear-form">Clear</button>
+    <button type="button" id="generate-html">Generate HTML</button>
+    <button type="button" id="generate-json">Generate JSON</button>
+    <button type="button" id="generate-xml">Generate XML</button>
+</div>
+
+<div id="generation-result" hidden>
+    <label for="generated-code">Generated Code:</label>
+    <textarea id="generated-code" rows="15" readonly></textarea>
+</div>
+</form>
+<!-- Container for the generated introduction -->
+<div id="intro-result" hidden></div>
+    </main>
+    <!-- div loads the shared footer -->
+    <div data-include="components/footer.html"></div>
+</body>
+</html>

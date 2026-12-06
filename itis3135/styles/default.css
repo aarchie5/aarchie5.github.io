@@ -454,7 +454,7 @@ h6.display-name {
 .picture-comparison {
     display: flex;
     justify-content: center;
-    align-items: flex-end;;
+    align-items: flex-end;
     gap: 15px;
     flex-wrap: wrap;
     margin: 20px auto;
@@ -507,4 +507,146 @@ h6.display-name {
 .pictures-page figcaption {
     text-align: center;
     margin-top: 12px;
+}
+/* Introduction Form */
+
+.intro-form {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: #e6e6e6;
+    border: 3px solid darkgreen;
+    border-radius: 10px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Form sections */
+
+.intro-form fieldset {
+    min-width: 0;
+    border: 1px solid #6f541f;
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.intro-form legend {
+    color: #6f541f;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 0 8px;
+}
+
+/* Form labels and input fields */
+
+.intro-form label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 5px;
+}
+
+.intro-form input,
+.intro-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #666;
+    border-radius: 5px;
+    box-sizing: border-box;
+    /* White provides contrast against the grey form. */
+    background-color: #fff;
+    color: #303633;
+    font: inherit;
+}
+
+.intro-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Picture preview */
+
+.intro-form figure {
+    text-align: center;
+    margin: 15px auto;
+}
+
+#picture-preview {
+    max-width: 250px;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.intro-form figcaption {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Individual course sections */
+
+.intro-form .course {
+    background-color: #d5d9c4;
+    border: 1px solid darkgreen;
+}
+
+/* Form buttons */
+
+.intro-form button {
+    padding: 12px 20px;
+    background-color: darkgreen;
+    color: #f5f0df;
+    border: none;
+    border-radius: 5px;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.intro-form button:hover {
+    background-color: #303633;
+}
+
+.intro-form .delete-course {
+    background-color: #6f541f;
+}
+
+.intro-form .delete-course:hover {
+    background-color: #303633;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Keyboard accessibility */
+
+.intro-form :focus-visible {
+    outline: 3px solid #6f541f;
+    outline-offset: 3px;
+}
+
+/* Responsive introduction form */
+
+@media screen and (max-width: 600px) {
+    .intro-form {
+        padding: 10px;
+    }
+
+    .intro-form fieldset {
+        padding: 10px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .intro-form button {
+        width: 100%;
+    }
 }
