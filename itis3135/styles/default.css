@@ -435,3 +435,76 @@ h6.display-name {
         padding: 15px;
     }
 }
+/* everything pictures */
+
+
+/* Everything Pictures page styling */
+
+.picture-links {
+    text-align: center;
+    line-height: 2;
+    padding: 10px 15px;
+    background: linear-gradient(145deg, #e6e6e6, #ffffff, #b3b3b3, #f2f2f2, #999999);
+    border-radius: 10px;
+    border: 4px solid darkgreen;
+    margin: 20px auto;
+}
+
+/* Displays image comparisons side by side. */
+.picture-comparison {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px auto;
+
+}
+
+.picture-comparison figure {
+    flex: 1 1 20%;
+    min-width: 0;
+    margin: 0;
+}
+
+.picture-comparison img {
+    max-width: 100%;
+}
+
+/* Gives both enlargement examples equal display space. */
+.enlargement-comparison figure {
+    flex: 1 1 45%;
+}
+
+.enlargement-comparison img {
+    width: 100%;
+}
+
+/* Responsive image comparisons for smaller screens. */
+@media screen and (max-width: 600px) {
+    .picture-comparison figure {
+        flex: 1 1 45%;
+    }
+
+    .enlargement-comparison figure {
+        flex: 1 1 100%;
+    }
+}
+.pictures-page img {
+    border: 5px ridge grey;
+    box-sizing: border-box;
+}
+/* Center all photographs and captions on the Pictures page */
+.pictures-page figure {
+    text-align: center;
+}
+
+.pictures-page img {
+    display: block;
+    margin: 0 auto;
+}
+
+.pictures-page figcaption {
+    text-align: center;
+    margin-top: 12px;
+}

@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaija Archie's Abysmal Anteater || ITIS3135 || Everything Pictures</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/spikey2.png">
+    <script src="scripts/include.min.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- loads header via component -->
+    <div data-include="components/header.html"></div>
+
+    <!-- class is for styling for everything page -->
+    <main class="pictures-page">
+        <h2>Everything Pictures</h2>
+
+        <p>This page explores different image formats, image resizing,
+            proportions, and the effects of enlarging low-resolution images.
+            These techniques are demonstrated though a selected high quality image
+            as well as a personally taken photo.
+        </p>
+
+        <section>
+            <h3>Pexels Photograph - Retro Toy Telephone</h3>
+
+            <p>I selected this photograph because of my interest in retro
+                and novelty collectibles. The image features a colorful
+                vintage toy telephone against a blue background. The
+                photograph was taken by Ann Hannes and obtained from
+                <a href="https://www.pexels.com/photo/14128150/" target="_blank">Pexels</a>.
+                The original image is a JPEG with dimensions of 6000 x 4000
+                pixels and a file size of approximately 0.93 MB.</p>
+
+            <article>
+                <h4>Original Image</h4>
+
+                <p>The original photograph was converted into several
+                    different formats to demonstrate the differences
+                    between image representations.</p>
+
+                <!-- picture navigation styling -->
+                <p class="picture-links">
+                    <a href="images/retro-toy-telephone-14128150@ann-hannes_pexels.jpg" target="_blank">Original JPEG</a> ||
+                    <a href="images/retro-toy-telephone-14128150@ann-hannes_pexels.gif" target="_blank">GIF</a> ||
+                    <a href="images/retro-toy-telephone-14128150@ann-hannes_pexels-grayscale.jpg" target="_blank">Grayscale</a> ||
+                    <a href="images/retro-toy-telephone-14128150@ann-hannes_pexels-bw.png" target="_blank">Black and White</a>
+                </p>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+
+                <p>CSS can reduce the displayed size of an image without
+                    modifying its original dimensions or file size.</p>
+
+                <figure>
+                    <!-- Inline CSS demonstrates resizing without editing the original file. -->
+                    <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels.jpg"
+                        alt="Colorful retro toy telephone against a blue background"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Original 6000 x 4000 image downsized using CSS.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+
+                <p>The original photograph was resized using an image editor
+                    while maintaining its original aspect ratio. This reduces
+                    the actual pixel dimensions of the image.</p>
+
+                <figure>
+                    <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-600x400.jpg"
+                        alt="Proportionately reduced photograph of a retro toy telephone"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Properly reduced image - 600 x 400 pixels.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+
+                <p>Reducing the height or width independently changes the
+                    original aspect ratio and distorts the appearance of
+                    the telephone. Each additional reduction is based on
+                    the dimensions of the preceding variation.</p>
+
+                <!-- div flex container displays the distorted images side by side -->
+                <div class="picture-comparison">
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-600x268.jpg"
+                            alt="Retro telephone compressed vertically by 33 percent"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Height reduced by 33% - 600 x 268.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-600x180.jpg"
+                            alt="Retro telephone compressed vertically a second time"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Height reduced again by 33% - 600 x 180.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-402x400.jpg"
+                            alt="Retro telephone compressed horizontally by 33 percent"
+                            style="width: 402px; height: auto;">
+                        <figcaption>Width reduced by 33% - 402 x 400.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-269x400.jpg"
+                            alt="Retro telephone compressed horizontally a second time"
+                            style="width: 260px; height: auto;">
+                        <figcaption>Width reduced again by 33% - 269 x 400.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+
+                <p>The properly reduced image was resized to 25% of its
+                    dimensions. Both versions are displayed at the same
+                    size using CSS to demonstrate the loss of detail
+                    when enlarging a lower-resolution image.</p>
+
+                <!-- Both images use identical display widths for comparison. -->
+                <div class="picture-comparison enlargement-comparison">
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-600x400.jpg"
+                            alt="Higher-resolution photograph of a retro toy telephone"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Properly reduced image - 600 x 400.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/retro-toy-telephone-14128150@ann-hannes_pexels-150x100.jpg"
+                            alt="Low-resolution telephone photograph enlarged using CSS"
+                           style="width: 600px; height: auto;">
+                        <figcaption>150 x 100 image enlarged using CSS.</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Personal Photograph - Round Button</h3>
+
+            <p>I selected a round button for my personal photograph because
+                its circular shape makes changes in image proportions
+                easy to recognize. The photograph was taken by me,
+                Adaija Archie, using my personal phone. The original
+                photograph is a JPEG with dimensions of 2316 x 3088
+                pixels and a file size of approximately 1.81 MB.</p>
+
+            <article>
+                <h4>Original Image</h4>
+
+                <p>My personal photograph was converted into the same
+                    image formats as the Pexels photograph to demonstrate
+                    their visual differences.</p>
+
+                <!-- picture navigation styling -->
+                <p class="picture-links">
+                    <a href="images/aarchie-round-button.jpg" target="_blank">Original JPEG</a> ||
+                    <a href="images/aarchie-round-button.gif" target="_blank">GIF</a> ||
+                    <a href="images/aarchie-round-button-grayscale.jpg" target="_blank">Grayscale</a> ||
+                    <a href="images/aarchie-round-button-bw.png" target="_blank">Black and White</a>
+                </p>
+            </article>
+
+            <article>
+                <h4>Downsizing Images with CSS</h4>
+
+                <p>The original photograph is displayed at a smaller size
+                    using CSS while preserving its original proportions
+                    and pixel dimensions.</p>
+
+                <figure>
+                    <!-- Inline CSS reduces the displayed size of the original image. -->
+                    <img src="images/aarchie-round-button.jpg"
+                        alt="Personal photograph featuring a circular button"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Original 2316 x 3088 image downsized using CSS.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+
+                <p>The photograph was resized using an image editor
+                    while maintaining its original aspect ratio.
+                    The circular button retains its original shape.</p>
+
+                <figure>
+                    <img src="images/aarchie-round-button-600x800.jpg"
+                        alt="Proportionately reduced photograph of a circular button"
+                        style="width: 600px; height: auto;">
+                    <figcaption>Properly reduced image - 600 x 800 pixels.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4>
+
+                <p>Changing the height and width independently distorts
+                    the circular button. Reducing the height makes the
+                    button appear wider, while reducing the width makes
+                    it appear taller and narrower.</p>
+
+                <!-- div flex container displays the distorted images side by side. -->
+                <div class="picture-comparison">
+                    <figure>
+                        <img src="images/aarchie-round-button-600x536.jpg"
+                            alt="Circular button flattened by reducing the image height"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Height reduced by 33% - 600 x 536.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/aarchie-round-button-600x359.jpg"
+                            alt="Circular button flattened further by a second height reduction"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Height reduced again by 33% - 600 x 359.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/aarchie-round-button-402x800.jpg"
+                            alt="Circular button narrowed by reducing the image width"
+                            style="width: 402px; height: auto;">
+                        <figcaption>Width reduced by 33% - 402 x 800.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/aarchie-round-button-269x800.jpg"
+                            alt="Circular button narrowed further by a second width reduction"
+                            style="width: 269px; height: auto;">
+                        <figcaption>Width reduced again by 33% - 269 x 800.</figcaption>
+                    </figure>
+                </div>
+            </article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4>
+
+                <p>The properly reduced photograph was resized to 25%
+                    of its dimensions. Displaying both images at the
+                    same size demonstrates how enlarging a low-resolution
+                    photograph can negatively affect its visual quality.</p>
+
+                <!-- Both images use identical display widths for comparison. -->
+                <div class="picture-comparison enlargement-comparison">
+                    <figure>
+                        <img src="images/aarchie-round-button-600x800.jpg"
+                            alt="Higher-resolution photograph of a circular button"
+                            style="width: 600px; height: auto;">
+                        <figcaption>Properly reduced image - 600 x 800.</figcaption>
+                    </figure>
+
+                    <figure>
+                        <img src="images/aarchie-round-button-150x200.jpg"
+                            alt="Low-resolution button photograph enlarged using CSS"
+                            style="width: 600px; height: auto;">
+                        <figcaption>150 x 200 image enlarged using CSS.</figcaption>
+                    </figure>
+                </div>
+            </article>
+        </section>
+    </main>
+<!-- footer component -->
+    <div data-include="components/footer.html"></div>
+</body>
+</html>
