@@ -83,23 +83,23 @@ function addCourse() {
 
     coursesContainer.appendChild(newCourse);
     updateCourseNumbers();
-}
-
-// Add a course when the button is clicked
-addCourseButton.addEventListener("click", addCourse);
-
-// Delete the selected course
-coursesContainer.addEventListener("click", function (event) {
-    if (event.target.classList.contains("delete-course")) {
-        event.target.closest(".course").remove();
-        updateCourseNumbers();
     }
-});
-// Reference the Clear button
-const clearButton = document.getElementById("clear-form");
 
-// Restore the original form values and courses
-form.addEventListener("reset", function () {
+    // Add a course when the button is clicked
+    addCourseButton.addEventListener("click", addCourse);
+
+    // Delete the selected course
+    coursesContainer.addEventListener("click", function (event) {
+        if (event.target.classList.contains("delete-course")) {
+            event.target.closest(".course").remove();
+            updateCourseNumbers();
+        }
+    });
+    // Reference the Clear button
+    const clearButton = document.getElementById("clear-form");
+
+    // Restore the original form values and courses
+    form.addEventListener("reset", function () {
     coursesContainer.innerHTML = originalCourses;
 
     // Restore the original image after the form resets
@@ -206,9 +206,8 @@ function createListItem(label, text) {
 
     return item;
 }
-
 // Generate the introduction page
-function generateIntroduction(data) {
+function generateIntroduction(data, codeOnly = false) {
     introResult.replaceChildren();
 
     // Acknowledgment statement
@@ -307,11 +306,24 @@ function generateIntroduction(data) {
     const courseList = document.createElement("ol");
 
     data.courses.forEach(function (course) {
-        courseList.appendChild(createListItem(
-            course.department + course.courseNumber +
-            " - " + course.courseTitle + ":",
-            course.reasonForTaking
-        ));
+    const courseCode = course.department + course.courseNumber;
+    const courseName = courseCode + " - " + course.courseTitle;
+
+    const item = createListItem(
+        courseName + ":",
+        course.reasonForTaking
+    );
+
+    // Link ITIS3135 to the course contract
+    if (courseCode.toUpperCase() === "ITIS3135") {
+        const link = createElement("a", courseName);
+        link.href = "contract.html";
+
+        const strong = item.querySelector("strong");
+        strong.replaceChildren(link, document.createTextNode(":"));
+    }
+
+    courseList.appendChild(item);
     });
 
     courseItem.appendChild(courseList);
@@ -345,6 +357,12 @@ function generateIntroduction(data) {
     );
 
     introResult.appendChild(quote);
+    // Return the generated HTML without hiding the form
+    if (codeOnly) {
+        const html = introResult.innerHTML;
+        introResult.replaceChildren();
+        return html;
+    }
 
         // Update the footer with the submitted links
     const footerLinks = document.querySelectorAll(".alt-footer a");
@@ -389,3 +407,147 @@ form.addEventListener("submit", function (event) {
     const data = getFormData();
     generateIntroduction(data);
 });
+// Reference the generated code container
+const generationResult = document.getElementById("generation-result");
+const generatedCode = document.getElementById("generated-code");
+
+// Display generated source code
+function displayGeneratedCode(code) {
+    generatedCode.value = code;
+    generationResult.hidden = false;
+}
+
+// Generate formatted JSON from the form data
+function generateJSON() {
+    const data = getFormData();
+    const json = JSON.stringify(data, null, 4);
+
+    displayGeneratedCode(json);
+}
+
+// Generate JSON when the button is clicked
+document.getElementById("generate-json").addEventListener(
+    "click", generateJSON
+);
+// Escape special characters for valid XML
+function escapeXML(value) {
+    return String(value)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&apos;");
+}
+
+// Convert the introduction data into formatted XML
+function convertToXML(data, tag, level = 0) {
+    const indent = "    ".repeat(level);
+
+    if (Array.isArray(data)) {
+        const itemTag = tag === "courses" ? "course" : "link";
+
+        const items = data.map(function (item) {
+            return convertToXML(item, itemTag, level + 1);
+        }).join("\n");
+
+        return `${indent}<${tag}>\n${items}\n${indent}</${tag}>`;
+    }
+
+    if (typeof data === "object" && data !== null) {
+        const items = Object.entries(data).map(function ([key, value]) {
+            return convertToXML(value, key, level + 1);
+        }).join("\n");
+
+        return `${indent}<${tag}>\n${items}\n${indent}</${tag}>`;
+    }
+
+    return `${indent}<${tag}>${escapeXML(data)}</${tag}>`;
+}
+
+// Generate XML from the current form information
+function generateXML() {
+    const data = getFormData();
+
+    const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+        convertToXML(data, "introduction");
+
+    displayGeneratedCode(xml);
+}
+
+// Generate XML when the button is clicked
+document.getElementById("generate-xml").addEventListener(
+    "click", generateXML
+);
+
+    // Format HTML elements with consistent indentation
+    function formatHTML(element, level = 0) {
+        const indent = "    ".repeat(level);
+        const blockTags = ["MAIN", "FOOTER", "UL", "OL", "FIGURE"];
+
+        if (!blockTags.includes(element.tagName) &&
+            !element.querySelector("ol, ul")) {
+            return indent + element.outerHTML;
+        }
+
+        const clone = element.cloneNode(false);
+        const openingTag = clone.outerHTML.split("><")[0] + ">";
+
+        const content = Array.from(element.childNodes).map(function (node) {
+            if (node.nodeType === Node.ELEMENT_NODE) {
+                return formatHTML(node, level + 1);
+            }
+
+            return "    ".repeat(level + 1) + node.textContent.trim();
+        }).filter(function (line) {
+            return line.trim() !== "";
+        }).join("\n");
+
+        return openingTag.startsWith("<")
+            ? indent + openingTag + "\n" + content + "\n" +
+            indent + "</" + element.tagName.toLowerCase() + ">"
+            : indent + element.outerHTML;
+    }
+
+// Generate HTML source code from the current form data
+    function generateHTML() {
+        const data = getFormData();
+        const html = generateIntroduction(data, true);
+
+        // Create the main introduction content
+        const main = document.createElement("main");
+
+        main.appendChild(createElement("h2", "Introduction Form"));
+        main.insertAdjacentHTML("beforeend", html);
+
+        // Create the footer links
+        const footer = document.createElement("footer");
+
+        data.footerLinks.forEach(function (item, index) {
+            if (index > 0) {
+                footer.appendChild(document.createTextNode(" || "));
+            }
+
+            const link = createElement("a", item.label);
+            link.setAttribute("href", item.url);
+            footer.appendChild(link);
+        });
+
+        // Display the formatted HTML
+        const output = formatHTML(main) + "\n\n" + footer.outerHTML;
+
+        displayGeneratedCode(output);
+    }
+
+    // Generate HTML when the button is clicked
+    document.getElementById("generate-html").addEventListener(
+        "click", generateHTML
+);
+// Clear and hide the generated source code
+function clearGeneratedCode() {
+    generatedCode.value = "";
+    generationResult.hidden = true;
+}
+
+// Remove generated code when the form is reset or cleared
+form.addEventListener("reset", clearGeneratedCode);
+clearButton.addEventListener("click", clearGeneratedCode);
