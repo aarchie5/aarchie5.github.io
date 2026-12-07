@@ -14,8 +14,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <script src="scripts/include.min.js" defer></script>
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-<script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="scripts/locations.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -125,6 +126,31 @@
             </div>
         </section>
 
+        <!-- Class maintains consistent section styling -->
+<section class="services">
+    <h3>Check Your Service Area</h3>
+    <p>Select your city to determine which rental services are available in your area.</p>
+
+    <!-- ID connects the city selection to JavaScript -->
+    <label for="city">Select Your City:</label>
+    <select id="city">
+        <option value="">Choose Your City</option>
+        <option value="Charlotte">Charlotte, NC</option>
+        <option value="Matthews">Matthews, NC</option>
+        <option value="Mint Hill">Mint Hill, NC</option>
+        <option value="Pineville">Pineville, NC</option>
+        <option value="Concord">Concord, NC</option>
+        <option value="Huntersville">Huntersville, NC</option>
+        <option value="Gastonia">Gastonia, NC</option>
+        <option value="Fort Mill">Fort Mill, SC</option>
+        <option value="Other">Other Location</option>
+    </select>
+
+    <!-- ID identifies the dynamically updated service result -->
+    <p id="service-result" aria-live="polite">
+        Select a city to check availability.
+    </p>
+</section>
     </main>
 
     <!-- Loads the shared business footer -->

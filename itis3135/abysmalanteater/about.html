@@ -14,22 +14,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <script src="scripts/include.min.js" defer></script>
-<script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
-<script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="scripts/specialists.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-    <!-- Loads the shared business header -->
+    <!-- div loads the shared business header -->
     <div data-include="components/header.html"></div>
 
     <main>
         <h2>About Us</h2>
 
-        <!-- Introduces the company and its specialists -->
+        <!-- class creates the company introduction layout -->
         <section class="hero">
 
-            <!-- Groups the company introduction -->
+            <!-- div and class group the company introduction -->
             <div class="hero-content">
+
+                <!-- class styles the promotional subtitle -->
                 <p class="eyebrow">Not Your Average Exterminators</p>
 
                 <h3>Meet the Team Behind the Snout.</h3>
@@ -53,18 +56,18 @@
 
             <figure>
                 <img src="images/mascot.png"
-                     alt="Cartoon team of anteater pest control specialists">
-                <figcaption>Our Dedicated Pest Control Specialists</figcaption>
+                     alt="Abysmal Anteater Pest Control company mascot">
+                <figcaption>Meet Our Pest Control Specialist</figcaption>
             </figure>
 
         </section>
 
-        <!-- class introduces the company's core values -->
+        <!-- class styles the company's core values section -->
         <section class="services">
             <h3>What We Stand For</h3>
 
-            <!-- div organizes the company values into cards -->
-            <div class="service-grid">
+            <!-- div and class organize the company values into cards -->
+            <div class="rental-cards">
 
                 <article>
                     <h4>Animal Care</h4>
@@ -93,9 +96,52 @@
             </div>
         </section>
 
+        <!-- class maintains consistent section styling -->
+        <section class="services">
+            <h3>Meet Your Potential Exterminator</h3>
+
+            <p>
+                Every anteater has a unique personality and appetite.
+                Discover which of our hungry specialists could be
+                assigned to your next rental.
+            </p>
+
+            <!-- id identifies the dynamically updated employee profile -->
+            <article aria-live="polite">
+                <h4 id="specialist-name">Your Specialist Awaits!</h4>
+
+                <!-- spans and ids allow JavaScript to update employee credentials -->
+                <p>
+                    <strong>Age:</strong>
+                    <span id="specialist-age">Pending</span>
+                </p>
+
+                <p>
+                    <strong>Length of Employment:</strong>
+                    <span id="specialist-employment">Pending</span>
+                </p>
+
+                <p>
+                    <strong>Specialization:</strong>
+                    <span id="specialist-specialization">Pending</span>
+                </p>
+
+                <!-- id identifies the dynamically updated description -->
+                <p id="specialist-description">
+                    Click the button below to meet a member of our team.
+                </p>
+            </article>
+
+            <!-- class styles the button and id connects it to JavaScript -->
+            <button type="button" class="rental-button" id="specialist-button">
+                Meet Your Exterminator
+            </button>
+
+        </section>
+
     </main>
 
-    <!-- Loads the shared business footer -->
+    <!-- div loads the shared business footer -->
     <div data-include="components/footer.html"></div>
 
 </body>

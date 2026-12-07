@@ -14,6 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 
     <script src="scripts/include.min.js" defer></script>
+    <script src="scripts/calculator.js" defer></script>
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
@@ -120,6 +121,30 @@
             </div>
         </section>
 
+        <!-- Class maintains consistent section styling -->
+<section class="services">
+    <h3>Estimate Your Rental Cost</h3>
+    <p>Select your preferred rental package and quantity to estimate your total cost.</p>
+
+    <!-- IDs connect calculator inputs to JavaScript -->
+    <label for="package">Select a Rental Package:</label>
+    <select id="package">
+        <option value="49.99">The Snack Attack - $49.99</option>
+        <option value="129.99">The Colony Crusher - $129.99</option>
+        <option value="299.99">The All-You-Can-Eat - $299.99</option>
+    </select>
+
+    <p>
+        <label for="quantity">Number of Rentals:</label>
+        <input type="number" id="quantity" min="1" value="1">
+    </p>
+
+    <!-- ID identifies the dynamically calculated total -->
+    <p>
+        <strong>Estimated Total:</strong>
+        <output id="total" aria-live="polite">$49.99</output>
+    </p>
+</section>
     </main>
 
     <!-- Loads the shared business footer -->
