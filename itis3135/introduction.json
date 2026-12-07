@@ -1,0 +1,68 @@
+{
+    "firstName": "Adaija",
+    "middleName": "",
+    "nickname": "",
+    "lastName": "Archie",
+    "acknowledgment": "I understand that what I put here is publicly available on the web and I won't put anything here that I don't want the public to see",
+    "acknowledgmentDate": "9/6/26",
+    "prettyNameDivider": "|",
+    "adjectives": "Abysmal",
+    "animal": "Anteater",
+    "img": "images/profile.jpeg",
+    "pictureAlt": "Photo of myself ATV-ing in December for my birthday.",
+    "caption": "Photo of myself ATV-ing in December for my birthday.",
+    "personalInfo": {
+        "statement": "Hey there! My name is Adaija and this is my personal introductory page. I'm 25, Alabama born and Florida raised, and love computer science. I hope to use this page to improve my personal HTML skill and express myself in a new way!",
+        "personalBackground": "I am 25 and moved here right before COVID. I am originally from Florida and desperately miss the lifestyle out there; however, I don’t see myself going back anytime soon. Womp womp!",
+        "professionalBackground": "I work as a hiring manager at a popular movie theatre chain here in Charlotte. I have been with them for about five years now, and if all goes well, I intend to use my time with the company to introduce myself to their technical roles once my degree is complete.",
+        "academicBackground": "I began my schooling at CPCC and quickly transferred to UNCC for Computer Science.",
+        "subjectBackground": "I have no experience when it comes to front end web design; however, the activity from day one was really engaging since I got a glimpse of what it looks like to make a webpage!",
+        "primaryWorkComputer": "I typically use my macbook.",
+        "primaryWorkLocation": "Home.",
+        "alternateComputerLocation": "Campus computer at UNC Charlotte"
+    },
+    "courses": [
+        {
+            "department": "ITIS",
+            "courseNumber": "3200",
+            "courseTitle": "Intro to Info Security & Privacy",
+            "reasonForTaking": "I've always wanted to learn more about ethical hacking."
+        },
+        {
+            "department": "ITIS",
+            "courseNumber": "3135",
+            "courseTitle": "Front-End App Development",
+            "reasonForTaking": "Required for degree path."
+        }
+    ],
+    "quote": "A diamond is just a lump of coal that did well under pressure.",
+    "quoteAuthor": "Henry Kissinger",
+    "funnyItem": "I have been to more countries than US states!",
+    "somethingToShare": "I looooove my car and absolutely would love to talk car mods with anyone :D",
+    "footerLinks": [
+        {
+            "label": "CLT Web",
+            "url": "https://webpages.charlotte.edu/aarchie5/"
+        },
+        {
+            "label": "GitHub.io",
+            "url": "https://aarchie5.github.io/"
+        },
+        {
+            "label": "GitHub",
+            "url": "https://github.com/aarchie5"
+        },
+        {
+            "label": "freeCodeCamp",
+            "url": "https://www.freecodecamp.org/aacompsci"
+        },
+        {
+            "label": "Codecademy",
+            "url": "https://www.codecademy.com/profiles/aarchie00"
+        },
+        {
+            "label": "LinkedIn",
+            "url": "https://www.linkedin.com/in/aarchie15"
+        }
+    ]
+}

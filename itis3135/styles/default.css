@@ -650,3 +650,321 @@ h6.display-name {
         width: 100%;
     }
 }
+
+/* =========================================
+   Classmate TV
+   ========================================= */
+
+
+/* Contains the main television and broadcast information */
+.tv-section {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 850px;
+}
+
+/* Creates the retro woodgrain television casing */
+.television {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    margin: 25px auto;
+    background: linear-gradient(135deg, #74543b, #493323);
+    border: 5px solid #38281d;
+    border-radius: 25px;
+    box-shadow: 0 8px 0 #38281d;
+    max-width: 750px;
+    box-sizing: border-box;
+}
+
+/* Creates the rounded CRT television screen */
+.tv-screen {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 4 / 3;
+    background-color: #202820;
+    border: 12px solid #34332f;
+    border-radius: 35px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* Adds subtle CRT scanlines to the television display */
+.tv-screen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        transparent 0,
+        transparent 3px,
+        rgba(25, 30, 25, 0.12) 4px
+    );
+    pointer-events: none;
+}
+
+/* Displays the featured classmate photograph */
+#tv-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Displays the current channel number */
+#tv-channel {
+    position: absolute;
+    top: 10px;
+    left: 15px;
+    margin: 0;
+    padding: 4px 8px;
+    background-color: #202820;
+    color: #b9f5a5;
+    font-family: monospace;
+    font-size: 20px;
+    z-index: 1;
+}
+
+/* Displays television loading and signal messages */
+#tv-screen-status {
+    color: #b9f5a5;
+    font-family: monospace;
+    text-align: center;
+}
+
+/* Organizes the television control panel */
+.tv-panel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100px;
+    flex-shrink: 0;
+    padding: 10px;
+    background-color: #b8a58b;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+/* Styles the fictional television manufacturer */
+.tv-brand {
+    font-family: Georgia, serif;
+    font-size: 11px;
+    font-weight: bold;
+    color: #493323;
+    margin: 0;
+}
+
+/* Styles the television tuning controls */
+/* Styles the television tuning controls */
+.tv-panel button {
+    width: 65px;
+    min-height: 40px;
+    padding: 6px;
+    border: 2px solid #62594d;
+    border-radius: 20px;
+    background-color: #34332f;
+    color: #f5ead6;
+    font-weight: bold;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* Highlights television controls when hovered */
+.tv-panel button:hover:not(:disabled) {
+    background-color: #62594d;
+}
+
+/* Indicates unavailable television controls */
+.tv-panel button:disabled {
+    opacity: 0.5;
+    cursor: default;
+}
+
+/* Creates the decorative television speaker grille */
+.tv-speaker {
+    width: 65px;
+    height: 65px;
+    border-radius: 5px;
+    background: repeating-linear-gradient(
+        #493323 0,
+        #493323 3px,
+        #b8a58b 3px,
+        #b8a58b 7px
+    );
+}
+
+/* Contains information about the current broadcast */
+.tv-details {
+    padding: 15px;
+    margin: 20px auto;
+}
+
+/* Styles the featured classmate's name */
+#tv-name {
+    font-size: 26px;
+    margin: 10px 0;
+}
+
+/* Styles the featured classmate's mascot */
+#tv-mascot {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Styles the featured classmate's favorite quote */
+#tv-quote {
+    font-family: Georgia, serif;
+    font-style: italic;
+    max-width: 650px;
+    margin: 20px auto;
+}
+
+/* Separates the directory from the main television */
+.channel-section {
+    border-top: 2px solid currentColor;
+    padding-top: 20px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+/* Styles the directory search field */
+#channel-search {
+    display: block;
+    width: 100%;
+    max-width: 350px;
+    margin: 10px auto;
+    padding: 10px;
+    border: 1px solid #74543b;
+    border-radius: 5px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+/* Organizes all classmates into a responsive grid */
+#channel-directory {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin: 25px auto;
+}
+
+/* Creates a uniform clickable classmate card */
+.channel-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+    padding: 12px;
+    border: 2px solid #b8a58b;
+    border-radius: 8px;
+    background-color: #f5ead6;
+    color: #493323;
+    font: inherit;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+/* Highlights a card when hovered */
+.channel-card:hover {
+    border-color: #74543b;
+    background-color: #e5d5bb;
+}
+
+/* Highlights the currently broadcasting classmate */
+.active-channel {
+    border-color: #810e1e;
+    box-shadow: inset 0 0 0 2px #810e1e;
+}
+
+/* Styles the channel number above each photograph */
+.channel-number {
+    font-family: monospace;
+    font-weight: bold;
+    color: #810e1e;
+}
+
+/* Creates a uniform photograph area */
+.channel-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #d8cbb5;
+    border-radius: 5px;
+}
+
+/* Keeps directory photographs consistent in size */
+.channel-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Styles classmate names */
+.channel-name {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+/* Styles classmate mascots */
+.channel-mascot {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Provides visible keyboard navigation indicators */
+.channel-card:focus-visible,
+.tv-panel button:focus-visible {
+    outline: 3px solid #810e1e;
+    outline-offset: 3px;
+}
+
+/* Ensures hidden television elements remain hidden */
+.tv-section [hidden],
+.channel-section [hidden] {
+    display: none;
+}
+
+/* Adjusts the television and directory for mobile screens */
+@media screen and (max-width: 600px) {
+    .television {
+        flex-direction: column;
+        padding: 12px;
+    }
+
+    .tv-panel {
+        flex-direction: row;
+        flex-wrap: wrap;
+        width: 100%;
+    }
+
+    .tv-speaker {
+        display: none;
+    }
+
+    .tv-screen {
+        width: 100%;
+        border-width: 8px;
+    }
+
+    #channel-directory {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .channel-card {
+        padding: 8px;
+    }
+
+    .channel-name {
+        font-size: 14px;
+    }
+}

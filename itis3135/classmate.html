@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adaija Archie's Abysmal Anteater || ITIS3135 || Classmate TV</title>
+    <link rel="stylesheet" href="styles/default.css">
+    <link rel="icon" type="image/png" href="images/spikey2.png">
+    <script src="scripts/include.min.js" defer></script>
+    <script src="scripts/classmates.js" defer></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Classmate TV</h2>
+
+
+        <!-- Main interactive television -->
+        <section class="tv-section">
+            <h3>Now Broadcasting</h3>
+
+            <div class="television">
+
+                <!-- Television display -->
+                <div class="tv-screen">
+                    <p id="tv-channel">CH --</p>
+                    <img id="tv-image" src="images/spikey2.png" alt="Featured classmate" hidden>
+                    <p id="tv-screen-status">Awaiting Broadcast...</p>
+                </div>
+
+                <!-- Television control panel -->
+                <div class="tv-panel">
+                    <p class="tv-brand">ANTEATER</p>
+
+                    <button type="button" id="tv-previous"
+                        aria-label="Previous channel" disabled>
+                        −
+                    </button>
+
+                    <button type="button" id="tv-next"
+                        aria-label="Next channel" disabled>
+                        +
+                    </button>
+
+                    <button type="button" id="tv-random" disabled>
+                        Random
+                    </button>
+
+                    <div class="tv-speaker" aria-hidden="true"></div>
+                </div>
+            </div>
+
+            <!-- Information about the selected classmate -->
+            <div class="tv-details" aria-live="polite">
+                <h4 id="tv-name">Loading Classmates...</h4>
+                <p id="tv-mascot"></p>
+
+                <blockquote id="tv-quote" hidden>
+                    <p id="tv-quote-text"></p>
+                    <p id="tv-quote-author"></p>
+                </blockquote>
+            </div>
+        </section>
+
+        <!-- Directory containing every classmate -->
+        <section class="channel-section">
+            <h3>Channel Directory</h3>
+
+            <p>
+                Browse all available channels below and select a
+                classmate to tune into their broadcast.
+            </p>
+
+            <label for="channel-search">Find a Classmate:</label>
+            <input type="search" id="channel-search"
+                placeholder="Search by name or mascot">
+
+            <p id="channel-status" aria-live="polite">
+                Loading available channels...
+            </p>
+
+            <div id="channel-directory"></div>
+        </section>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+</body>
+</html>
