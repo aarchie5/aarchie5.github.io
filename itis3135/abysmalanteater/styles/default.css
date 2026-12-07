@@ -1,0 +1,264 @@
+/* General Page Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 1600px;
+    margin: 0 auto;
+    background-color: #F4F0E8;
+    color: #283747;
+    font-family: "Nunito", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Heading Typography */
+h1 {
+    font-family: "Fredoka", Georgia, serif;
+    font-weight: 600;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin: 10px 0;
+}
+
+h2 {
+    font-family: "Fredoka", Georgia, serif;
+    font-weight: 600;
+    font-size: 2rem;
+    text-align: center;
+}
+
+h3 {
+    font-family: "Fredoka", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.8rem;
+    line-height: 1.2;
+}
+
+h4 {
+    font-family: "Fredoka", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin-top: 0;
+}
+
+/* General Links */
+a {
+    color: #B95010;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 3px solid #F58A32;
+}
+
+/* Business Header */
+header {
+    background-color: #283747;
+    color: #F4F0E8;
+    text-align: center;
+    padding: 25px 20px;
+    border-bottom: 5px solid #F58A32;
+}
+
+header img {
+    width: 130px;
+    height: auto;
+}
+
+header p {
+    margin: 5px 0 20px;
+}
+
+/* Primary Navigation */
+nav {
+    text-align: center;
+}
+
+nav a {
+    display: inline-block;
+    margin: 5px 10px;
+    color: #F4F0E8;
+    font-weight: 700;
+}
+
+nav a:hover {
+    color: #F58A32;
+    text-decoration: underline;
+}
+
+/* Main Content Area */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+/* Class creates the main promotional layout */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 35px 0 50px;
+}
+
+/* Class groups the promotional text */
+.hero-content {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Class styles the small promotional heading */
+.eyebrow {
+    color: #B95010;
+    font-size: 0.9rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Class styles the main promotional heading */
+.hero-heading {
+    font-size: 3rem;
+    margin: 15px 0 25px;
+}
+
+/* Class styles the rental links as buttons */
+.rental-button {
+    display: inline-block;
+    background-color: #F58A32;
+    color: #283747;
+    font-weight: 800;
+    padding: 14px 25px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.rental-button:hover {
+    background-color: #283747;
+    color: #F4F0E8;
+    text-decoration: none;
+}
+
+/* General Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+figure {
+    margin: 20px auto;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 0.9rem;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Class controls image placement within the hero */
+.hero figure {
+    flex: 1;
+    padding: 20px;
+}
+
+/* Class controls promotional image sizing */
+.hero img {
+    max-width: 450px;
+    width: 100%;
+}
+
+/* Class styles the secondary content section */
+.services {
+    background-color: #D1CBC2;
+    padding: 35px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+/* Class styles the secondary section heading */
+.services-heading {
+    text-align: center;
+    margin-top: 0;
+}
+
+/* Class organizes the rental cards into columns */
+.rental-cards {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+/* Class styles the individual rental cards */
+.rental-cards article {
+    flex: 1;
+    background-color: #F4F0E8;
+    margin: 10px;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #F58A32;
+}
+
+/* Business Footer */
+footer {
+    background-color: #283747;
+    color: #F4F0E8;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 5px solid #F58A32;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: #F58A32;
+}
+
+footer a:hover {
+    color: #F4F0E8;
+    text-decoration: underline;
+}
+
+/* Tablet Responsiveness */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .rental-cards {
+        flex-direction: column;
+    }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    .services {
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 15px 0 30px;
+    }
+
+    .hero-heading {
+        font-size: 2rem;
+    }
+
+    nav {
+        font-size: 0.9rem;
+    }
+
+    header img {
+        width: 100px;
+    }
+}
