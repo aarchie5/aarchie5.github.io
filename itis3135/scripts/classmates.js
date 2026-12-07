@@ -20,7 +20,7 @@ const tvScreenStatus = document.getElementById("tv-screen-status");
 // References to channel directory elements
 const directory = document.getElementById("channel-directory");
 const search = document.getElementById("channel-search");
-const status = document.getElementById("channel-status");
+const channelStatus = document.getElementById("channel-status");
 
 // References to television controls
 const previousButton = document.getElementById("tv-previous");
@@ -183,22 +183,28 @@ function renderDirectory() {
         }
     });
 
-    status.textContent =
+    channelStatus.textContent =
         "Showing " + visibleChannels + " of " +
         classmates.length + " available channels.";
 
     if (visibleChannels === 0) {
-        status.textContent = "No matching channels found.";
+        channelStatus.textContent = "No matching channels found.";
     }
 }
 
 // Retrieves live introduction data from the server
 async function loadClassmates() {
     try {
+        console.log("Connecting to classmate API...");
+
         const response = await fetch(apiUrl);
 
+        console.log("API response status:", response.status);
+
         if (!response.ok) {
-            throw new Error("Introduction data unavailable");
+            throw new Error(
+                "Introduction data unavailable: " + response.status
+            );
         }
 
         const allIntroductions = await response.json();
@@ -208,6 +214,11 @@ async function loadClassmates() {
             Array.isArray(allIntroductions)) {
             throw new Error("Invalid introduction data");
         }
+
+        console.log(
+            "API records received:",
+            Object.keys(allIntroductions).length
+        );
 
         // Converts API submissions into usable classmate records
         classmates = Object.entries(allIntroductions)
@@ -242,8 +253,12 @@ async function loadClassmates() {
         // Organizes channels alphabetically
         classmates.sort((a, b) => a.name.localeCompare(b.name));
 
+        console.log("Classmates successfully processed:", classmates.length);
+
         if (classmates.length === 0) {
-            status.textContent = "No channels are currently available.";
+            channelStatus.textContent =
+                "No channels are currently available.";
+
             tvName.textContent = "No Classmates Available";
             tvScreenStatus.textContent = "No Signal";
             return;
@@ -259,7 +274,10 @@ async function loadClassmates() {
         renderDirectory();
 
     } catch (error) {
-        status.textContent =
+        // Temporarily displays errors for troubleshooting
+        console.error("Classmate API error:", error);
+
+        channelStatus.textContent =
             "Unable to load classmates. Please refresh the page.";
 
         tvName.textContent = "Broadcast Unavailable";

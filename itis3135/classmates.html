@@ -12,26 +12,27 @@
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
+    <!-- div header component --->
     <div data-include="components/header.html"></div>
 
     <main>
         <h2>Classmate TV</h2>
 
 
-        <!-- Main interactive television -->
+        <!-- class groups the interactive tv for styling -->
         <section class="tv-section">
             <h3>Now Broadcasting</h3>
 
             <div class="television">
 
-                <!-- Television display -->
+                <!-- class plays as television display -->
                 <div class="tv-screen">
                     <p id="tv-channel">CH --</p>
                     <img id="tv-image" src="images/spikey2.png" alt="Featured classmate" hidden>
                     <p id="tv-screen-status">Awaiting Broadcast...</p>
                 </div>
 
-                <!-- Television control panel -->
+                <!-- class groups television control panel -->
                 <div class="tv-panel">
                     <p class="tv-brand">ANTEATER</p>
 
@@ -53,7 +54,7 @@
                 </div>
             </div>
 
-            <!-- Information about the selected classmate -->
+            <!-- class groups information about the selected classmate -->
             <div class="tv-details" aria-live="polite">
                 <h4 id="tv-name">Loading Classmates...</h4>
                 <p id="tv-mascot"></p>
@@ -65,7 +66,7 @@
             </div>
         </section>
 
-        <!-- Directory containing every classmate -->
+        <!-- class groups directory containing every classmate -->
         <section class="channel-section">
             <h3>Channel Directory</h3>
 
@@ -73,19 +74,20 @@
                 Browse all available channels below and select a
                 classmate to tune into their broadcast.
             </p>
-
+            <!-- id connects to search input to label js filter -->
             <label for="channel-search">Find a Classmate:</label>
             <input type="search" id="channel-search"
                 placeholder="Search by name or mascot">
 
+            <!--id allows js to dispplay number of channels-->
             <p id="channel-status" aria-live="polite">
                 Loading available channels...
             </p>
-
+            <!-- so that js can insert channel cards -->
             <div id="channel-directory"></div>
         </section>
     </main>
-
+    <!-- footer component-->
     <div data-include="components/footer.html"></div>
 </body>
 </html>
